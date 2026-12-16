@@ -95,8 +95,3 @@
 - [Power BI Financial Dashboard](https://github.com/RuslanRoff/power-bi-financial-dashboard)
 - [E-commerce Unit Economics](https://github.com/RuslanRoff/ecommerce-unit-economics)
 - [SQL Sales Analytics](https://github.com/RuslanRoff/sql-data-analytics)
-
-
-## Predictive Analytics
-
-[Дополнительный математический пайплайн](./predictive_analytics/README.md) — демонстрация моделирования на синтетических данных, отдельно от исходного исследования.
