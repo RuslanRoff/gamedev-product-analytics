@@ -1,7 +1,21 @@
+<div align="center">
+
+<sub>PRODUCT ANALYTICS · 01 · RUSLAN RAZUDALOV</sub>
+
 # GameDev Product Analytics
 
 Исследование пользовательского поведения, игрового обучения и монетизации.
-[Открыть Jupyter Notebook](./project-2%20GAMEDEV.ipynb)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-3776AB?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4679A6?style=flat-square)
+
+**19 926 регистраций · 68 559 строк · 1 600 записей покупок**
+
+**[Открыть Jupyter Notebook](./project-2%20GAMEDEV.ipynb)** · [Все проекты](https://github.com/RuslanRoff)
+
+</div>
+
+---
+
 ## О проекте
 
 Самостоятельный аналитический pet-проект, направленный на выявление точек роста игрового продукта и исследование взаимосвязи между прохождением обучения и совершением покупок.
@@ -66,8 +80,16 @@
 
 Полученные результаты отражают наблюдаемые статистические связи и не доказывают причинно-следственную зависимость.
 
+---
+
 ## Автор
 
-Руслан Разудалов — Data Analyst.
+**Руслан Разудалов · Data Analyst**
 
-Telegram: https://t.me/Feriet33
+[GitHub](https://github.com/RuslanRoff) · [Telegram](https://t.me/Feriet33)
+
+### Другие проекты
+
+- [Power BI Financial Dashboard](https://github.com/RuslanRoff/power-bi-financial-dashboard)
+- [E-commerce Unit Economics](https://github.com/RuslanRoff/ecommerce-unit-economics)
+- [SQL Sales Analytics](https://github.com/RuslanRoff/sql-data-analytics)
