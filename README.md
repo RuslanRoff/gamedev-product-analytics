@@ -1,5 +1,7 @@
 ![GameDev Product Analytics — portfolio cover](./assets/cover.svg)
 
+[English version](./README.en.md)
+
 <div align="center">
 
 <sub>PRODUCT ANALYTICS · 01 · RUSLAN RAZUDALOV</sub>
